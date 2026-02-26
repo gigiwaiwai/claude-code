@@ -4,7 +4,16 @@ This directory contains some official Claude Code plugins that extend functional
 
 ## What are Claude Code Plugins?
 
-Claude Code plugins are extensions that enhance Claude Code with custom slash commands, specialized agents, hooks, and MCP servers. Plugins can be shared across projects and teams, providing consistent tooling and workflows.
+A **plugin** is a self-contained package that extends Claude Code with new capabilities. Think of it like an app you install on your phone — it adds specific features without changing the core system.
+
+Each plugin can bundle together any combination of:
+- **Slash commands** — new `/command` shortcuts you can invoke in Claude Code
+- **Agents** — specialized AI workers with a focused role (e.g. a bug detector, a PR reviewer)
+- **Skills** — reusable instructions or personas that shape how Claude behaves
+- **Hooks** — scripts that automatically run before or after Claude takes an action
+- **MCP servers** — connections to external tools like databases, GitHub, or Slack
+
+Plugins can be shared across projects and teams, providing consistent tooling and workflows. You can install them from community marketplaces or create your own.
 
 Learn more in the [official plugins documentation](https://docs.claude.com/en/docs/claude-code/plugins).
 
